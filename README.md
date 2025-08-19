@@ -38,25 +38,25 @@ Data Oracle is a comprehensive analytics dashboard for League of Legends esports
 ### Installation
 
 1. Clone the repository
+
    ```
-   git clone [repository-url]
+   git clone https://github.com/CloudyWSA/oracle-data
    cd oracle-data
    ```
-
 2. Install dependencies
+
    ```
    npm install
    # or
    pnpm install
    ```
-
 3. Start the development server
+
    ```
    npm run dev
    # or
    pnpm dev
    ```
-
 4. Open [http://localhost:3000](http://localhost:3000) in your browser
 
 ## Usage
@@ -76,14 +76,17 @@ The uploaded CSV file should contain the following required columns:
 - `result`: Match result (1 for win, 0 for loss)
 
 For player data (participantid 1-10):
+
 - `playername`: Name of the player
 - `champion`: Champion played
 - `position`: Role position (top, jng, mid, bot, sup)
 
 For team data (participantid 100/200):
+
 - `teamname`: Name of the team
 
 Additional columns for enhanced analysis:
+
 - Performance metrics (kills, deaths, assists, etc.)
 - Economy metrics (gold, CS)
 - Objective control (dragons, barons, towers)
